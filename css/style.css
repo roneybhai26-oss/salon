@@ -1,0 +1,2524 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", serif;
+}
+
+.container {
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: auto;
+    width: 100%;
+    max-width: 1170px;
+}
+
+.container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: auto;
+    width: 100%;
+}
+
+.header {
+    width: 100%;
+    float: left;
+    background-color: #282828;
+    border-bottom: 1px solid black;
+}
+
+.header .main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0px;
+}
+
+.header .main img {
+    width: 10%;
+}
+
+.header .main button {
+    background-color: #82b440;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 90px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.header .main button:hover {
+    background-color: #6f9a37;
+}
+
+
+.header1 {
+    width: 100%;
+    float: left;
+    background-color: #282828;
+}
+
+.header1 .main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0px;
+}
+
+.header1 .main p {
+    color: white;
+    display: inline-block;
+    font-style: italic;
+    font-size: 16px;
+    font-family: Gabriolaa;
+}
+
+.header1 .main ul {
+    display: inline-block;
+}
+
+.header1 .main ul li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 10px;
+    padding: 0;
+}
+
+.header1 .main ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+.header1 .main ul li a:hover {
+    color: #e32c2e;
+}
+
+.header1 .main ul li a .fa {
+    color: #969696;
+    position: relative;
+    top: 1px;
+    font-size: 16px;
+    padding-right: 5px;
+}
+
+.header2 {
+    width: 100%;
+    float: left;
+    background-color: black;
+}
+
+.header2 .main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+.header2 .main img {
+    width: 18%;
+}
+
+.header3 {
+    width: 100%;
+    float: left;
+    background-color: #282828;
+}
+
+.header3 .main {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.header3 .main ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 10px 0px;
+}
+
+.header3 .main ul li {
+    display: inline-block;
+}
+
+.header3 .main ul li a {
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+.header3 .main ul li a:hover {
+    color: #e32c2e;
+}
+
+.header3 .main ul li a i {
+    font-size: 14px;
+    margin-left: 5px;
+    display: none;
+}
+
+.header3 .main ul li .down {
+    width: 18%;
+    float: left;
+    position: absolute;
+    top: 80px;
+    background-color: #282828;
+    box-shadow: 0px 2px 0px red;
+    opacity: 0;
+    z-index: 9;
+    transition: 0.3s;
+    border: none;
+    text-align: left;
+    margin-left: 0px;
+    visibility: hidden;
+}
+
+.header3 .main ul li:hover .down {
+    opacity: 1;
+    visibility: visible;
+    top: 38px;
+}
+
+.header3 .main ul li .down ul {
+    padding: 0px;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.header3 .main ul li .down ul li {
+    height: 35px;
+    border-bottom: 1px solid black;
+    padding-top: 7px;
+}
+
+.header3 .main ul li .down ul li a {
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+.header3 .main ul li .down ul li a:hover {
+    color: #e32c2e;
+}
+
+.banner {
+    width: 100%;
+    float: left;
+    background-image: url(../images/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.banner .main {
+    width: 100%;
+    margin: 120px 0px;
+}
+
+.banner .main h2 {
+    color: white;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.banner .main h1 {
+    color: white;
+    font-size: 75px;
+    font-weight: 500;
+}
+
+.banner .main p {
+    line-height: 30px;
+    font-size: 16px;
+    color: #999999;
+    max-width: 395px;
+    margin-bottom: 20px;
+}
+
+.banner .main button {
+    color: white;
+    background-color: #e32c2e;
+    transition: 0.5s;
+    border: 1px solid black;
+    height: 43px;
+    width: 130px;
+    border-radius: 3px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.banner .main button:hover {
+    color: red;
+    background-color: white;
+}
+
+.banner .book {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.banner .book .time {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner .time ul {
+    padding: 20px 0;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.banner .time ul li .fa {
+    color: white;
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.banner .time ul li span {
+    color: white;
+    font-size: 18px;
+    font-family: Gabriolaa;
+}
+
+.banner .time ul li {
+    color: white;
+    list-style: none;
+    font-size: 15px;
+    font-family: Gabriolaa;
+}
+
+.banner .time button {
+    color: white;
+    background-color: #e32c2e;
+    transition: 0.5s;
+    border: none;
+    padding: 20px 30px;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.banner .time button .fa {
+    color: white;
+    transition: 0.5s;
+}
+
+.banner .time button:hover .fa {
+    color: #e32c2e;
+}
+
+.banner .time button:hover {
+    color: #e32c2e;
+    background-color: white;
+}
+
+.welcome {
+    width: 100%;
+    float: left;
+}
+
+.welcome .main {
+    width: 100%;
+    float: left;
+    margin-bottom: 60px;
+}
+
+.welcome .main .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 80px 0px;
+}
+
+.welcome .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+}
+
+.welcome .main .top img {
+    margin: 10px;
+}
+
+.welcome .main .top p {
+    font-family: Gabriolaa;
+    font-size: 18px;
+    color: #999999;
+    line-height: 30px;
+    width: 100%;
+    padding: 0px 82px;
+}
+
+.welcome .main .cutting {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+}
+
+.welcome .main .cutting .boxs {
+    width: 25%;
+    float: left;
+}
+
+.welcome .main .cutting .boxs .box {
+    width: 100%;
+    float: left;
+    position: relative;
+    text-align: center;
+}
+
+.welcome .main .cutting .boxs .box .pic {
+    width: 100%;
+    float: left;
+    overflow: hidden;
+    border: 1px solid #000;
+    line-height: 0;
+}
+
+.welcome .main .cutting .boxs .box .pic a {
+    text-decoration: none;
+    color: #000;
+}
+
+.welcome .main .cutting .boxs .box .pic a img {
+    width: 100%;
+    -webkit-filter: grayscale(100%);
+    -webkit-transform: scale(1.2) rotate(5deg);
+    transition: 0.5s;
+}
+
+.welcome .main .cutting .boxs .box:hover .pic a img {
+    width: 100%;
+    -webkit-transform: scale(1.0) rotate(0deg);
+    -webkit-filter: grayscale(0%);
+}
+
+.icon {
+    padding-top: 6px;
+    width: 57px;
+    height: 50px;
+    border: 1px solid #ddd;
+    display: inline-block;
+    overflow: hidden;
+    background: #e32c2e;
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    bottom: 74px;
+    transform-origin: center center;
+    transform: rotateX(0);
+    transition: 0.5s;
+
+}
+
+.box:hover .icon {
+    transform: rotateX(360deg);
+}
+
+.first {
+    display: none;
+}
+
+.box:hover .first {
+    display: block !important;
+}
+
+.box:hover .two {
+    display: none !important;
+}
+
+.icon img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.welcome .main .cutting .boxs .box h3 {
+    font-weight: 400;
+    margin-top: 240px;
+    font-size: 23px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.welcome .main .cutting .boxs .box:hover h3 {
+    color: #e32c2e;
+}
+
+.offers {
+    width: 100%;
+    float: left;
+    background-image: url(../images/hair.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.offers-col {
+    width: 100%;
+    float: left;
+    background-color: #000000b3;
+}
+
+.offers .main {
+    width: 100%;
+    float: left;
+    margin: 80px 0px;
+}
+
+.offers .main .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+
+.offers .main .top h1 {
+    font-family: Gabriolaa;
+    color: white;
+    font-size: 38px;
+    font-weight: 100;
+}
+
+.offers .main .top img {
+    margin: 10px 0px;
+}
+
+.offers .main .all {
+    width: 100%;
+    float: left;
+    margin: 50px 0px;
+}
+
+.offers .main .all .offer-down {
+    width: 25%;
+    float: left;
+    background-color: transparent;
+}
+
+.offers .main .all .offer-down .salon {
+    width: 100%;
+    float: left;
+}
+
+.offers .main .all .offer-down .salon h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.offers .main .all .offer-down .salon p {
+    line-height: 30px;
+    margin: 15px 0px;
+    font-size: 18px;
+    color: #aeaeae;
+    font-family: Gabriolaa;
+}
+
+.offers .main .all .offer-down .salon h1 {
+    color: #e32c2e;
+    font-size: 90px;
+    font-weight: 400;
+}
+
+.offers .main .all .offer-down .salon h1 sub {
+    font-size: 40px;
+}
+
+.offers .main .all .offer-down .salon h6 {
+    color: white;
+    font-family: Gabriolaa;
+    font-size: 14px;
+    font-weight: 100;
+}
+
+.offers .main .all .offer-down .salon h6 .fa {
+    color: #e32c2e;
+    font-size: 14px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.offers .main .all .our {
+    width: 75%;
+    float: left;
+}
+
+.offers .main .all .our .boxs {
+    width: 100%;
+    float: left;
+}
+
+.offers .main .all .our .boxs .box {
+    width: 93% !important;
+    float: left;
+    cursor: pointer;
+}
+
+.offers .main .all .our .boxs .box .pic {
+    width: 100%;
+    float: left;
+}
+
+.offers .main .all .our .boxs .box .pic img {
+    width: 100%;
+}
+
+.offers .main .all .our .boxs .box .text {
+    width: 100%;
+    float: left;
+    background-color: rgba(0, 0, 0, 0.7);
+    text-align: center;
+}
+
+.offers .main .all .our .boxs .box .text h1 {
+    margin-top: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+.offers .main .all .our .boxs .box .text h1:hover {
+    color: #e32c2e;
+}
+
+.offers .main .all .our .boxs .box .text p {
+    color: #e32c2e;
+    font-size: 20px;
+    margin: 15px 0px;
+}
+
+.offers .main .all .our .boxs .box .text button {
+    display: inline-block;
+    line-height: 48px;
+    color: #000;
+    min-width: 140px;
+    min-height: 50px;
+    color: #999999;
+    font-size: 16px;
+    border: 1px solid #666666;
+    background: #282828;
+    border-radius: 3px;
+    transition: 0.5s;
+    margin-bottom: 25px;
+    cursor: pointer;
+
+}
+
+.offers .main .all .our .boxs .box .text button:hover {
+    color: #e32c2e;
+    border: 1px solid #e32c2e;
+    background: white;
+}
+
+.our .slick-prev {
+    top: 410px;
+    left: 375px;
+    background: #000000ba;
+    z-index: 10;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e32c2e;
+    transition: 0.5s;
+}
+
+.our .slick-prev:before {
+    content: '\f104 ';
+    font-family: fontawesome;
+    color: white;
+    font-size: 32px;
+    transition: 0.5s;
+}
+
+.our .slick-prev:hover:before {
+    color: red;
+}
+
+.our .slick-next {
+    top: 410px;
+    right: 388px;
+    background: #000000ba;
+    z-index: 9;
+    border-radius: 0%;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e32c2e;
+    ;
+    transition: 0.5s;
+}
+
+.our .slick-next:hover:before {
+    color: red;
+}
+
+.our .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+    color: white;
+    font-size: 32px;
+    transition: 0.5s;
+}
+
+.Product {
+    width: 100%;
+    float: left;
+    background-image: url(../images/lady.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.Product .main {
+    width: 100%;
+    float: left;
+}
+
+.Product .main .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 70px 0px;
+}
+
+.Product .main .top h1 {
+    font-family: Gabriolaa;
+    color: black;
+    font-size: 38px;
+    font-weight: 100;
+}
+
+.Product .main .top img {
+    margin: 15px 0px;
+}
+
+.Product .main .left {
+    width: 35%;
+    float: left;
+}
+
+.Product .main .left h1 {
+    color: transparent;
+}
+
+
+.Product .main .red {
+    width: 65%;
+    float: left;
+}
+
+.Product .main .red .both {
+    width: 100% !important;
+    float: left;
+    text-align: center;
+    margin: auto;
+
+}
+
+.Product .main .red .both .pic {
+    width: 45%;
+    float: right;
+}
+
+.Product .main .red .both .pic img {
+    width: 100%;
+}
+
+.Product .main .red .both .text {
+    width: 50%;
+    float: left;
+    padding-left: 30px;
+}
+
+.Product .main .red .both .text h3 {
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.Product .main .red .both .text h3 span {
+    font-weight: 700;
+}
+
+.Product .main .red .both .text ul {
+    margin: 15px 0px;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.Product .main .red .both .text ul li {
+    list-style: none;
+    line-height: 1.8;
+    color: #777;
+    font-weight: 300;
+    font-size: 15px;
+    font-family: Gabriolaa;
+    font-style: italic;
+}
+
+.Product .main .red .both .text ul li .fa {
+    color: #e32c2e;
+    margin-right: 10px;
+}
+
+.Product .main .red .last {
+    width: 90%;
+    border: 1px solid black;
+    height: 60px;
+    align-content: center;
+    padding-left: 23px;
+    margin-top: 40px;
+    margin-bottom: 80px;
+    position: relative;
+    background-color: transparent;
+    padding-top: 17px;
+    margin-left: 45px;
+}
+
+.Product .main .red .last h2 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.Product .main .red .last h2 span {
+    font-weight: 700;
+}
+
+.Product .main .red .last h4 {
+    position: absolute;
+    background-color: #e32c2e;
+    color: white;
+    padding: 13px;
+    top: 0px;
+    right: 0;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.customer {
+    width: 100%;
+    float: left;
+    background-image: url(../images/black.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.customer .bb {
+    width: 100%;
+    float: left;
+    background-color: #00000096;
+}
+
+.customer .main {
+    width: 100%;
+    float: left;
+}
+
+.customer .main .boxs {
+    width: 25%;
+    float: left;
+}
+
+.customer .main .boxs .box {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 50px 0px;
+}
+
+.customer .main .boxs .box p {
+    font-size: 70px;
+    font-weight: 100;
+    color: #e32c2e;
+    font-family: Gabriolaa;
+    height: 80px;
+}
+
+.customer .main .boxs .box img {
+    margin: 20px 0px;
+}
+
+.customer .main .boxs .box h5 {
+    color: white;
+    font-family: Gabriolaa;
+    font-size: 18px;
+    font-weight: 100;
+    height: 80px;
+    line-height: 80px;
+}
+
+.experts {
+    width: 100%;
+    float: left;
+}
+
+.experts .main {
+    width: 100%;
+    float: left;
+}
+
+.experts .main .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 80px 0px;
+}
+
+.experts .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+}
+
+.experts .main .top img {
+    margin: 10px;
+}
+
+.experts .main .top p {
+    font-family: Gabriolaa;
+    font-size: 18px;
+    color: #999999;
+    line-height: 30px;
+    width: 100%;
+    padding: 0px 82px;
+}
+
+.experts .main .all {
+    width: 100%;
+    float: left;
+}
+
+.experts .main .all .boxs {
+    width: 25%;
+    float: left;
+}
+
+.experts .main .all .boxs .box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    position: relative;
+    margin-bottom: 70px;
+
+}
+
+.experts .main .all .boxs .box .pic {
+    width: 100%;
+    float: left;
+}
+
+.experts .main .all .boxs .box .pic img {
+    width: 70%;
+    border-radius: 100px;
+    -webkit-filter: grayscale(100%);
+}
+
+.experts .main .all .boxs .box .hov {
+    width: 129%;
+    border-radius: 100%;
+    position: absolute;
+    text-align: center;
+    left: -42px;
+    top: -82px;
+    background-color: #dbdbdb9e;
+    height: 365px;
+    transform: scale(0.6);
+    transition: 0.5s;
+    opacity: 0;
+}
+
+.experts .main .all .boxs .box:hover .hov {
+    left: -24px;
+    top: -69px;
+    width: 117%;
+    height: 339px;
+    opacity: 1;
+}
+
+.experts .main .all .boxs .box .hov .fa {
+    color: black;
+    transition: 1.1s;
+    font-size: 30px;
+    margin-right: 15px;
+    margin-top: 157px;
+    cursor: pointer;
+}
+
+.experts .main .all .boxs .box .hov .fa:hover {
+    color: #e32c2e;
+}
+
+.experts .main .all .boxs .box .text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.experts .main .all .boxs .box .text h3 {
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+.experts .main .all .boxs .box .text h3:hover {
+    color: #e32c2e;
+    cursor: pointer;
+}
+
+.experts .main .all .boxs .box .text p {
+    color: #e32c2e;
+    font-family: Gabriolaa;
+    font-size: 16px;
+}
+
+.blog {
+    width: 100%;
+    float: left;
+    background-image: url(../images/laptop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.blog .main {
+    width: 100%;
+    float: left;
+}
+
+.blog .main .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 80px 0px;
+}
+
+.blog .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+    color: white;
+}
+
+.blog .main .top img {
+    margin: 10px;
+}
+
+.blog .main .all {
+    width: 100%;
+    margin-bottom: 80px;
+    display: flex;
+    gap: 29px;
+}
+
+.blog .main .all .boxs {
+    width: 33%;
+    float: left;
+}
+
+.blog .main .all .boxs .box {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.blog .main .all .boxs .box .pic {
+    width: 100%;
+    float: left;
+    max-height: 239px;
+    border: 1px solid black;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.blog .main .all .boxs .box:hover .pic {
+    border: 1px solid #e32c2e;
+}
+
+.blog .main .all .boxs .box .pic img {
+    width: 100%;
+    -webkit-filter: grayscale(100%);
+    -webkit-transform: scale(1.2) rotate(5deg);
+    transition: 0.5s;
+}
+
+.blog .main .all .boxs .box:hover .pic img {
+    width: 100%;
+    -webkit-transform: scale(1.0) rotate(0deg);
+    -webkit-filter: grayscale(0%);
+}
+
+
+.blog .main .all .boxs .box .date {
+    position: absolute;
+    left: 152px;
+    top: 227px;
+    text-align: center;
+}
+
+.blog .main .all .boxs .box .date h3 {
+    color: white;
+    background-color: black;
+    transition: 0.5s;
+    font-size: 13px;
+    font-weight: 300;
+    height: 45px;
+    width: 70px;
+    line-height: 1.3;
+    padding-top: 5px;
+}
+
+.blog .main .all .boxs .box:hover .date h3 {
+    color: white;
+    background-color: #e32c2e;
+    border: 1px solid black;
+}
+
+.blog .main .all .boxs .box .text {
+    width: 100%;
+    float: left;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.blog .main .all .boxs .box .text h1 {
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 40px;
+}
+
+.blog .main .all .boxs .box .text p {
+    font-style: italic;
+    font-size: 16px;
+    line-height: 25px;
+    color: #999999;
+    padding: 15px 30px;
+    font-family: Gabriolaa;
+}
+
+.blog .main .all .boxs .box .text h5 {
+    display: inline-block;
+    color: #e32c2e;
+    font-family: Gabriolaa;
+    font-style: italic;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.blog .main .all .boxs .box .text h5 .fa {
+    color: #999999;
+    margin-right: 5px;
+
+}
+
+.plans {
+    width: 100%;
+    float: left;
+}
+
+.plans .main {
+    width: 100%;
+    float: left;
+}
+
+.plans .main .top {
+    width: 100%;
+    float: left;
+    margin: 80px 0px;
+    text-align: center;
+}
+
+.plans .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+    color: black;
+}
+
+.plans .main .top img {
+    margin: 10px;
+}
+
+.plans .main .both {
+    width: 100%;
+    float: left;
+}
+
+.plans .main .both .left {
+    width: 45%;
+    float: left;
+}
+
+.plans .main .both .left .pic {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.plans .main .both .left .pic img {
+    width: 100%;
+    max-height: 460px;
+}
+
+.plans .main .both .left .pic h1 {
+    color: white;
+    position: absolute;
+    right: 20px;
+    max-width: 145px;
+    font-size: 39px;
+    top: 10px;
+    text-align: right;
+}
+
+.plans .main .both .left .pic h1 span {
+    font-weight: bolder;
+}
+
+.plans .main .both .right {
+    width: 55%;
+    float: left;
+}
+
+.plans .main .both .right .blow {
+    width: 100%;
+    float: left;
+    padding: 0px 10px;
+}
+
+.plans .main .both .right .blow .lash {
+    width: 100%;
+    float: left;
+}
+
+.plans .main .both .right .blow .lash ul li {
+    background-color: #000000;
+    border-bottom: 1px dashed #808080;
+    color: #999999;
+    display: block;
+    padding: 14px 16px 14px 15px;
+    position: relative;
+    font-size: 15px;
+    font-style: italic;
+    font-family: Gabriolaa;
+}
+
+.plans .main .both .right .blow .lash ul li .fa {
+    color: #333333;
+    margin-right: 5px;
+}
+
+.plans .main .both .right .blow .lash ul li h4 {
+    display: inline-block;
+    border-bottom: 1px dashed #f19697;
+    color: #fff;
+    font-size: 18px;
+    padding: 16px 15px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 18%;
+    background-color: #e32c2e;
+}
+
+.right .slick-prev {
+    top: -40px;
+    left: 500px;
+    background: #000000ba;
+    z-index: 10;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #e32c2e;
+    transition: 0.5s;
+}
+
+.right .slick-prev:before {
+    content: '\f104 ';
+    font-family: fontawesome;
+    color: white;
+    font-size: 32px;
+    transition: 0.5s;
+}
+
+.right .slick-prev:hover:before {
+    color: red;
+}
+
+.right .slick-next {
+    top: -40px;
+    right: 44px;
+    background: #000000ba;
+    z-index: 9;
+    border-radius: 0%;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #e32c2e;
+    transition: 0.5s;
+}
+
+.right .slick-next:hover:before {
+    color: red;
+}
+
+.right .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+    color: white;
+    font-size: 32px;
+    transition: 0.5s;
+}
+
+.clients {
+    width: 100%;
+    float: left;
+}
+
+.clients .main {
+    width: 100%;
+    float: left;
+}
+
+.clients .main .top {
+    width: 100%;
+    float: left;
+    margin: 80px 0px;
+    text-align: center;
+}
+
+.clients .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+    color: black;
+}
+
+.clients .main .top img {
+    margin: 10px;
+}
+
+.clients .main .root {
+    width: 100%;
+    float: left;
+}
+
+.clients .main .client {
+    width: 100%;
+    float: left;
+}
+
+.clients .main .client .pic {
+    display: flex;
+    justify-content: center;
+}
+
+.clients .main .client .pic img {
+    width: 12%;
+    border-radius: 100%;
+}
+
+.clients .main .client .text {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 25px 287px;
+    margin-bottom: 50px;
+}
+
+.clients .main .client .text p {
+    font-size: 15px;
+    font-style: italic;
+    font-family: Gabriolaa;
+    color: #999999;
+    line-height: 1.3;
+    padding-bottom: 15px;
+}
+
+.clients .main .client .text h3 {
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    border-top: 2px solid #80808069;
+    padding-top: 20px;
+}
+
+.clients .main .client .text h4 {
+    color: red;
+    font-size: 17px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.root .slick-prev {
+    top: 65px;
+    left: 400px;
+    z-index: 10;
+}
+
+.root .slick-prev:before {
+    content: '\f104 ';
+    font-family: fontawesome;
+    color: rgb(165, 165, 165);
+    font-size: 40px;
+}
+
+.root .slick-next {
+    top: 65px;
+    right: 400px;
+    z-index: 9;
+}
+
+.root .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+    color: rgb(165, 165, 165);
+    font-size: 40px;
+}
+
+.footer {
+    width: 100%;
+    float: left;
+    background-color: black;
+}
+
+.footer .main {
+    width: 100%;
+    float: left;
+}
+
+.footer .main .boxs {
+    width: 25%;
+    float: left;
+    margin: 80px 0px;
+}
+
+.footer .main .boxs .box {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.footer .main .boxs .box h3 {
+    text-transform: capitalize;
+    color: #cccccc;
+    font-weight: 400;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.footer .main .boxs .box p {
+    color: #707070;
+    line-height: 18px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-family: Gabriolaa;
+    max-width: 222px;
+}
+
+.footer .main .boxs .box h4 {
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    color: #cccccc;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.footer .main .boxs .box h5 {
+    font-size: 16px;
+    font-style: normal;
+    color: #e32c2e;
+    font-family: Gabriolaa;
+    font-weight: 100;
+}
+
+.footer .main .boxs .box h2 {
+    text-transform: capitalize;
+    width: 100%;
+    margin: 15px 0px;
+    color: #cccccc;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.footer .main .boxs .box h6 {
+    color: #e32c2e;
+    font-family: Gabriolaa;
+    font-weight: 100;
+    font-size: 13px;
+}
+
+.footer .main .boxs .box ul li a {
+    color: #707070;
+    text-decoration: none;
+    font-family: Gabriolaa;
+    line-height: 2;
+    font-size: 13px;
+    transition: 0.5s;
+}
+
+.footer .main .boxs .box ul li:hover a {
+    color: #e32c2e;
+}
+
+.footer .main .boxs .box p span {
+    color: white;
+    font-size: 13px;
+    font-family: Gabriolaa;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.footer .main .boxs .box p span:hover {
+    color: #e32c2e;
+}
+
+.footer .main .boxs .box h1 {
+    color: white;
+    font-family: Gabriolaa;
+    font-weight: 100;
+    font-size: 13px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.footer .main .boxs .box h1:hover {
+    color: #e32c2e;
+}
+
+.footer .main .boxs .box input {
+    background-color: transparent;
+    border: 1px solid gray;
+    height: 40px;
+    width: 250px;
+    padding-left: 10px;
+    font-style: italic;
+    color: white;
+}
+
+.footer .main .boxs .box .rot .fa {
+    color: #707070;
+    position: absolute;
+    font-size: 30px;
+    top: 49px;
+    right: 47px;
+}
+
+.footer .main .boxs .box .fb {
+    width: 100%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+.footer .main .boxs .box .fb .fa {
+    background-color: transparent;
+    color: #707070;
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 9px;
+    transition: 0.5s;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+.footer .main .boxs .box .fb .fa:hover {
+    background-color: #e32c2e;
+    color: white;
+}
+
+.last {
+    width: 100%;
+    float: left;
+    background: #282828;
+    border-top: 1px solid #414141;
+    padding: 30px 0;
+}
+
+.last .main {
+    width: 100%;
+    float: left;
+}
+
+.last .main p {
+    font-size: 13px;
+    margin: 0;
+    color: #666666;
+}
+
+.last .main p span {
+    color: #666666;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.last .main p span:hover {
+    color: #e32c2e;
+}
+
+.gellery {
+    width: 100%;
+    float: left;
+}
+
+.gellery .main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0px;
+}
+
+.gellery .main h4 {
+    text-transform: uppercase;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.gellery .main h6 {
+    margin-bottom: 0;
+    color: #cccccc;
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.gellery .main h6 a {
+    color: #e32c2e;
+    text-decoration: none;
+}
+
+.beauty {
+    width: 100%;
+    float: left;
+}
+
+.beauty .main {
+    width: 100%;
+    float: left;
+}
+
+.beauty .main .top {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0px;
+}
+
+.beauty .main .top h1 {
+    font-family: Gabriolaa;
+    font-size: 38px;
+    font-weight: 100;
+}
+
+.beauty .main .top img {
+    margin: 0px;
+    padding: 0px;
+}
+
+.beauty .main .all {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+.beauty .main .all a {
+    min-width: 265px;
+    border: 1px solid #000;
+    color: #000;
+    font-style: italic;
+    font-size: 17px;
+    text-decoration: none;
+    min-height: 45px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.beauty .main .all a:hover {
+    border: 1px solid #e32c2e;
+    color: #e32c2e;
+}
+
+.girls {
+    width: 100%;
+    float: left;
+    column-count: 4;
+    margin-top: 70px;
+}
+
+.girls img {
+    width: 100%;
+}
+
+.girls .reed {
+    width: 100%;
+    float: left;
+    position: relative;
+    overflow: hidden;
+}
+
+.girls .reed .cool {
+    position: absolute;
+    background-color: rgba(227, 44, 46, 0.8);
+    top: 0;
+    width: 100%;
+    height: 0%;
+    transition: 0.5s;
+}
+
+.girls .reed:hover .cool {
+    height: 100%;
+}
+
+.girls .reed .cool ul {
+    position: absolute;
+    right: -21px;
+    transition: 0.5s;
+    opacity: 0;
+}
+
+.girls .reed:hover .cool ul {
+    right: 15px;
+    rotate: 0deg;
+    opacity: 1;
+}
+
+.girls .reed .cool ul li {
+    list-style: none;
+    background-color: white;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    rotate: 45deg;
+    transition: 0.5s;
+    margin-top: 25px;
+}
+
+.girls .reed:hover .cool ul li {
+    right: 15px;
+    rotate: 0deg;
+}
+
+.girls .reed .cool ul li .fa {
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+.book {
+    width: 100%;
+    float: left;
+    background-image: url(../images/brush.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.book .main {
+    width: 100%;
+    float: left;
+    font-family: "Roboto", serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 80px 0px;
+}
+
+.book .main h1 {
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+.book .main h1 span {
+    font-weight: bolder;
+}
+
+.book .main button {
+    color: white;
+    background-color: #e32c2e;
+    transition: 0.5s;
+    border: none;
+    font-size: 17px;
+    font-weight: 400;
+    border-radius: 5px;
+    padding: 15px 35px;
+    cursor: pointer;
+}
+
+.book .main button:hover {
+    color: #e32c2e;
+    background-color: white;
+}
+
+.show i {
+    display: none;
+}
+
+
+@media only screen and (max-width: 768px) {
+    .banner {
+        background-size: contain;
+    }
+
+    .banner .main {
+        margin: 20px 0px;
+    }
+
+    .banner .main h2 {
+        font-size: 30px;
+    }
+
+    .banner .main h1 {
+        font-size: 60px;
+    }
+
+    .banner .time ul li .fa {
+        display: none;
+    }
+
+    .banner .time button {
+        padding: 20px 25px;
+        font-size: 17px;
+    }
+
+    .welcome .main .top {
+        margin: 30px 0px;
+    }
+
+    .welcome .main .top p {
+        font-size: 16px;
+    }
+
+    .welcome .main .cutting .boxs .box h3 {
+        margin-top: 150px;
+        font-size: 17px;
+    }
+
+    .icon {
+        bottom: 40px;
+    }
+
+    .offers .main {
+        margin: 30px 0px;
+    }
+
+    .offers .main {
+        margin: 0px 0px;
+    }
+
+    .offers .main .top {
+        margin-top: 30px;
+    }
+
+    .offers .main .all .our {
+        width: 100%;
+    }
+
+    .offers .main .all .offer-down {
+        width: 100%;
+    }
+
+    .offers .main .all .offer-down .salon h1 {
+        font-size: 60px;
+    }
+
+    .offers .main .all .offer-down .salon h1 sub {
+        font-size: 30px;
+    }
+
+    .offers .main .all .offer-down .salon h6 {
+        display: inline-block;
+    }
+
+    .offers .main .all .offer-down .salon {
+        margin-bottom: 40px;
+    }
+
+    .our .slick-prev {
+        top: 360px;
+    }
+
+    .our .slick-next {
+        top: 360px;
+    }
+
+    .Product-col {
+        width: 100%;
+        float: left;
+        background-color: #00000075;
+    }
+
+    .Product .main .red .both .text h3 {
+        color: white;
+    }
+
+    .Product .main .red .both .text ul li {
+        color: white;
+    }
+
+    .Product .main .red .last h2 {
+        color: white;
+    }
+
+    .Product .main .red .last {
+        border: 1px solid white;
+    }
+
+    .Product .main .red .last h4 {
+        font-size: 27px;
+    }
+
+    .Product .main .left {
+        width: 0%;
+    }
+
+    .Product .main .red {
+        width: 100%;
+    }
+
+    .experts .main .top {
+        margin: 30px 0px;
+    }
+
+    .experts .main .top p {
+        font-size: 16px;
+    }
+
+    .experts .main .all .boxs .box .hov {
+        width: 130%;
+        left: -28px;
+        top: -58px;
+        height: 247px;
+    }
+
+    .experts .main .all .boxs .box:hover .hov {
+        left: -15px;
+        top: -45px;
+        width: 117%;
+        height: 219px;
+    }
+
+    .experts .main .all .boxs .box .hov .fa {
+        margin-top: 102px;
+    }
+
+    .right .slick-prev {
+        left: 615px;
+    }
+
+    .root .slick-prev {
+        left: 50px;
+    }
+
+    .root .slick-next {
+        right: 50px;
+    }
+
+    .plans .main .both .left {
+        display: none;
+    }
+
+    .plans .main .both .right {
+        width: 100%;
+    }
+
+    .blog .main .top {
+        margin: 20px 0px;
+    }
+
+    .blog .main .all .boxs .box .date {
+        left: 79px;
+        top: 135px;
+    }
+
+    .blog .main .all .boxs .box .text h1 {
+        font-size: 16px;
+    }
+
+    .blog .main .all .boxs .box .text p {
+        font-size: 16px;
+        padding: 15px 0px;
+    }
+
+    .clients .main .top {
+        margin: 40px 0px
+    }
+
+    .clients .main .top h1 {
+        font-size: 30px;
+    }
+
+    .clients .main .client .text {
+        padding: 25px 150px;
+    }
+
+    .footer .main .boxs {
+        width: 50%;
+        margin: 30px 0px;
+        height: 240px;
+    }
+
+    .beauty .main .all a {
+        min-width: 180px;
+    }
+
+
+}
+
+@media only screen and (max-width: 576px) {
+    .header3 .main ul li:hover .down {
+        position: static;
+    }
+
+    .header {
+        display: none;
+    }
+
+    .banner {
+        background-size: cover;
+    }
+
+    .header1 {
+        display: none;
+    }
+
+    .header2 .main {
+        justify-content: space-between;
+        padding: 15px 0px;
+    }
+
+    .show i {
+        display: block;
+        color: white;
+    }
+
+    .header3 .main ul {
+        display: flex;
+        gap: 0;
+        justify-content: stretch;
+        flex-direction: column;
+    }
+
+    .header3 .main ul {
+        position: fixed;
+        width: 100%;
+        left: 0;
+        padding: 0;
+        z-index: 999;
+        gap: 0 !important;
+        transform: scaleY(0);
+        transform-origin: top;
+        transition: 0.5s;
+        background-color: white;
+    }
+
+    .showall-menu {
+        transform: scaleY(1) !important;
+    }
+
+    .header3 .main ul li a {
+        font-weight: 400;
+        color: black;
+        font-size: 12px;
+        display: flex;
+    }
+
+    .header3 .main ul li {
+        padding: 10px 10px;
+        border-bottom: 1px solid black;
+    }
+
+    .header3 .main ul li .down ul {
+        position: static;
+        width: 100%;
+        padding: 0;
+        background-color: white;
+    }
+
+    .header3 .main ul li .down {
+        width: 100%;
+    }
+
+    .banner .main {
+        margin: 45px 0;
+        text-align: center;
+    }
+
+    .banner .main h2 {
+        color: white;
+        font-size: 22px;
+        font-weight: 400;
+    }
+
+    .banner .main h1 {
+        color: white;
+        font-size: 44px;
+        font-weight: 500;
+        margin: 10px 0;
+    }
+
+    .banner .main p {
+        line-height: 25px;
+        font-size: 13px;
+        color: #999999;
+        max-width: 340px;
+        margin-bottom: 20px;
+        margin: auto;
+    }
+
+    .banner .main button {
+        color: white;
+        background-color: #e32c2e;
+        transition: 0.5s;
+        border: 1px solid black;
+        height: 43px;
+        /* width: 130px; */
+        border-radius: 5px;
+        font-size: 15px;
+        cursor: pointer;
+        padding: 10px 20px;
+        margin-top: 20px;
+    }
+
+    .banner .book .time {
+        padding: 30px 0;
+        display: grid;
+    }
+
+    .banner .time ul {
+        margin-bottom: 25px;
+        padding: 0;
+    }
+
+    .banner .time button {
+        color: white;
+        background-color: #e32c2e;
+        transition: 0.5s;
+        border: none;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        margin: auto;
+        padding: 18px 30px;
+        border-radius: 5px;
+    }
+
+    .banner .book {
+        display: none;
+        background: rgb(0 0 0);
+    }
+
+    .banner .time ul li .fa {
+        display: none;
+    }
+
+    .header3 .main ul li a i {
+        font-size: 14px;
+        margin-left: 5px;
+        display: block;
+    }
+
+    .header2 .main img {
+        width: 23%;
+    }
+
+    .header3 .main ul li:hover .down {
+        top: 180px;
+    }
+
+    .header3 .main ul li:hover .homm {
+        top: 31px;
+    }
+
+    .header3 .main ul li .down ul li a {
+        margin-left: 0px;
+    }
+
+    .welcome .main {
+        margin-bottom: 0px;
+    }
+
+    .welcome .main .top {
+        margin: 40px 0px;
+    }
+
+    .welcome .main .top h1 {
+        font-size: 25px;
+    }
+
+    .welcome .main .cutting .boxs .box h3 {
+        margin-top: 310px;
+    }
+
+    .welcome .main .top p {
+        font-size: 14px;
+        padding: 0px 0px;
+        line-height: 24px !important;
+    }
+
+    .welcome .main .cutting {
+        display: block;
+    }
+
+    .welcome .main .cutting .boxs {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .icon {
+        bottom: 40px;
+    }
+
+    .offers .main {
+        margin: 30px 0px;
+    }
+
+    .offers .main .top h1 {
+        font-size: 30px;
+    }
+
+    .offers .main .all {
+        margin: 20px 0px;
+    }
+
+    .offers .main .all .offer-down {
+        width: 100%;
+        text-align: center;
+    }
+
+    .offers .main .all {
+        margin-bottom: 100px;
+    }
+
+    .offers .main .all .offer-down .salon h1 {
+        font-size: 40px;
+    }
+
+    .offers .main .all .offer-down .salon h1 sub {
+        font-size: 26px;
+    }
+
+    .offers .main .all .our .boxs .box {
+        width: 100% !important;
+    }
+
+    .our .slick-prev {
+        top: 485px;
+        left: 140px;
+
+    }
+
+    .our .slick-next {
+        top: 485px;
+        right: 140px;
+    }
+
+    .offers .main .all .our {
+        width: 100%;
+    }
+
+    .Product {
+        background-size: inherit;
+    }
+
+    .Product-col {
+        width: 100%;
+        float: left;
+        background-color: #00000075;
+    }
+
+    .Product .main .top {
+        margin: 20px 0px;
+    }
+
+    .Product .main .top h1 {
+        font-size: 30px;
+        color: white;
+    }
+
+    .Product .main .red .both .text h3 {
+        color: white;
+    }
+
+    .Product .main .top img {
+        width: 240px;
+    }
+
+    .Product .main .red .both .pic {
+        max-width: 200px;
+        text-align: center;
+        margin: auto;
+        float: none;
+    }
+
+    .clients .main .client .text {
+        margin-bottom: 20px !important;
+    }
+
+    .Product .main .red .both .text {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .Product .main .red {
+        width: 100%;
+    }
+
+    .Product .main .left {
+        display: none;
+    }
+
+    .Product .main .red .both .text ul li {
+        color: #c9c9c9;
+    }
+
+    .Product .main .red .last {
+        margin-bottom: 30px;
+    }
+
+    .Product .main .red .last {
+        padding-left: 15px;
+        padding-top: 0px;
+        border: 1px solid #ffffff;
+    }
+
+    .Product .main .red .last h4 {
+        font-size: 27px;
+    }
+
+    .Product .main .red .last {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 60px;
+        margin-top: 0;
+    }
+
+    .Product .main .red .both .text ul {
+        text-align: center;
+        padding: 0;
+    }
+
+    .Product .main .red .both .text {
+        padding: 0;
+    }
+
+    .Product .main .red .last h2 {
+        font-size: 15px;
+        position: absolute;
+        max-width: 300px;
+        color: white;
+    }
+
+    .customer .main .boxs {
+        width: 100%;
+    }
+
+    .customer .main .boxs .box {
+        margin: 30px 0px;
+    }
+
+    .experts .main .top {
+        margin: 30px 0px;
+    }
+
+    .experts .main .top h1 {
+        font-size: 25px;
+    }
+
+    .experts .main .top img {
+        width: 290px;
+    }
+
+    .experts .main .top p {
+        padding: 0px;
+        font-size: 14px;
+    }
+
+    .experts .main .all .boxs {
+        width: 100%;
+    }
+
+    .experts .main .all .boxs .box .pic img {
+        border-radius: 100%;
+    }
+
+    .experts .main .all .boxs .box:hover .hov {
+        left: -35px;
+        top: -93px;
+        width: 117%;
+        height: 131%;
+    }
+
+    .experts .main .all .boxs .box .hov .fa {
+        margin-top: 213px;
+    }
+
+    .experts .main .all .boxs .box .hov {
+        width: 129%;
+        left: -56px;
+        top: -110px;
+        height: 496px;
+
+    }
+
+    .blog .main .all .boxs .box .date {
+        left: 168px;
+        top: 215px;
+    }
+
+    .blog .main .all .boxs .box .text {
+        padding: 15px 43px;
+    }
+
+    .blog .main .top {
+        margin: 20px 0px;
+    }
+
+    .blog .main .all .boxs {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .blog .main .all {
+        display: block;
+    }
+
+    .blog .main .top h1 {
+        font-size: 30px;
+    }
+
+    .blog .main .top img {
+        width: 170px;
+    }
+
+    .plans .main .both .left {
+        display: none;
+    }
+
+    .right .slick-prev {
+        left: 145px;
+        top: 510px;
+    }
+
+    .right .slick-next {
+        top: 510px;
+        right: 145px;
+    }
+
+    .plans .main .both .right {
+        width: 100%;
+    }
+
+    .plans .main .top {
+        margin: 30px 0px;
+    }
+
+    .plans .main .both {
+        margin-bottom: 80px;
+    }
+
+
+    .clients .main .top {
+        margin: 30px 0px;
+    }
+
+    .clients .main .top h1 {
+        font-size: 30px;
+    }
+
+    .clients .main .top img {
+        width: 230px;
+    }
+
+    .clients .main .client .text {
+        padding: 25px 0px;
+    }
+
+    .clients .main .client .text p {
+        font-size: 14px;
+        padding: 0px 40px;
+        margin-bottom: 15px;
+    }
+
+    .root .slick-prev {
+        display: none !important;
+    }
+
+    .root .slick-next {
+        display: none !important;
+    }
+
+    .footer .main .boxs {
+        width: 100%;
+        float: left;
+        margin: 20px 0px;
+        height: auto;
+    }
+
+    .beauty .main .top {
+        margin-bottom: 30px;
+        margin-top: 0px;
+    }
+
+    .beauty .main .top h1 {
+        font-size: 30px;
+    }
+
+    .beauty .main .all a {
+        min-width: 60px;
+        font-size: 14px;
+    }
+
+    .girls {
+        margin-top: 30px;
+    }
+
+    .girls .reed .cool ul li {
+        width: 25px;
+        height: 25px;
+        margin-top: 5px;
+    }
+
+    .girls .reed .cool ul li .fa {
+        font-size: 14px;
+        padding-top: 6px;
+    }
+
+    .girls .reed:hover .cool ul {
+        right: 5px;
+    }
+
+    .book .main {
+        margin: 30px 0px;
+        text-align: center;
+    }
+
+    .book .main h1 {
+        font-size: 27px;
+    }
+}
